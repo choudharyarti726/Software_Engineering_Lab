@@ -1,0 +1,21 @@
+Id         Name       S1    S1G   S2    S2G   S3    S3G   S4    S4G   S5    S5G   Total   Percent  Cgpa   Grade 
+MI22A01    Arti       75    A     68    B+    85    A+    76    A     86    A+    390     78.00    7.80   A     
+MI22A02    Aman       60    B     60    B     67    B+    69    B+    63    B     319     63.80    6.38   B     
+MI22A03    Riya       95    O     90    O     96    O     87    A+    100   O     468     93.60    9.36   O     
+MI22A04    Rohit      45    F     53    D     60    B     48    F     51    D     257     51.40    5.14   D     
+MI22A05    Neha       82    A     84    A     77    A     88    A+    92    O     423     84.60    8.46   A     
+
+ Class  Summary: 
+Class Average Percentage : 74.28
+Highest Percentage       : 93.60
+Lowest Percentage        : 51.40
+
+ Grading Count 
+O  : 1
+A+ : 0
+A  : 2
+B+ : 0
+B  : 1
+C  : 0
+D : 1
+F  : 0
